@@ -30,3 +30,4 @@ skip-check:
   - CKV2_AWS_30 # postgresql and upgrade logs are already exported
   - CKV_AWS_356 # License Manager CheckoutLicense does not support resource ARNs
   - CKV_AWS_388 # Stack uses RDS PostgreSQL, not Aurora, and attaches no aws_s3 import/export role
+  - CKV_AWS_394 # Only the first two zones are used (sliced), so new zones do not change the deployment

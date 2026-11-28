@@ -29,3 +29,4 @@ skip-check:
   - CKV_AWS_161 # App authenticates to Postgres with Secrets Manager, not IAM DB auth
   - CKV2_AWS_30 # postgresql and upgrade logs are already exported
   - CKV_AWS_356 # License Manager CheckoutLicense does not support resource ARNs
+  - CKV_AWS_388 # Stack uses RDS PostgreSQL, not Aurora, and attaches no aws_s3 import/export role

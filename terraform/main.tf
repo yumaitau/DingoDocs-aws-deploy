@@ -19,6 +19,12 @@ data "aws_partition" "current" {}
 
 data "aws_availability_zones" "available" {
   state = "available"
+
+  # Restrict to standard AZs so opt-in Local/Wavelength zones never enter the list.
+  filter {
+    name   = "opt-in-status"
+    values = ["opt-in-not-required"]
+  }
 }
 
 locals {
